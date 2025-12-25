@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIU - Student Complaint System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+<!-- Navigation -->
+<nav class="navbar">
+    <div class="container">
+        <div class="nav-brand">
+            <img src="assets/images/logo.png" alt="AIU Logo" class="logo">
+            <h1>AIU Complaint System</h1>
+            <span class="subtitle">Ala-Too International University</span>
+        </div>
+        <div class="nav-menu" id="navMenu">
+            <ul class="nav-links">
+                <li><a href="#" onclick="loadDashboard()">Dashboard</a></li>
+                <li><a href="#" onclick="loadComplaints()">Complaints</a></li>
+                <li><a href="#" onclick="loadNewComplaint()">New Complaint</a></li>
+                <li id="authLinks">
+                    <!-- Will be populated by JavaScript -->
+                </li>
+            </ul>
+        </div>
+        <button class="menu-toggle" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </button>
+    </div>
+</nav>
+
+<!-- Main Content -->
+<main class="container" id="mainContent">
+    <!-- Content will be loaded here dynamically -->
+    <div class="loading" id="loading">
+        <div class="spinner"></div>
+        <p>Loading...</p>
+    </div>
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>AIU Complaint System</h3>
+                <p>Ala-Too International University</p>
+                <p>Ankara Street 1/8, Tunguch, Bishkek, Kyrgyzstan</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p><i class="fas fa-phone"></i> +996 312 631 425</p>
+                <p><i class="fas fa-envelope"></i> complaints@alatoo.edu.kg</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#" onclick="loadDashboard()">Dashboard</a></li>
+                    <li><a href="#" onclick="loadComplaints()">All Complaints</a></li>
+                    <li><a href="#" onclick="loadNewComplaint()">Submit Complaint</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Ala-Too International University. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Scripts -->
+<script src="js/utils.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/app.js"></script>
+<script src="js/complaint.js"></script>
+<script src="js/voting.js"></script>
+<script>
+    // Initialize app when DOM is loaded
+    document.addEventListener('DOMContentLoaded', function() {
+        initializeApp();
+    });
+</script>
+</body>
+</html>
